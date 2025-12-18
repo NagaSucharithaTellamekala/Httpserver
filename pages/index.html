@@ -1,17 +1,56 @@
-<html>
+<!-- <html>
     <head>
-        <title> welcome to our http server</title>
-            <style>
-               body {
-                    color: rgb(0, 255, 81);
-                }
-            </style>
-            </head>
-
-        <body>
-        <h1> About page </h1>
-        <h2>This is about our company that works on http server</h2>
-        <p> Please contact at support@123gmail.com</p>
+        <title> Login Page </title>
+    </head>
+    <style>
+        body  {
+background-color: aliceblue;
+         }
+    </style>
+  <body>
+    <form>
+        <label> User Name</label><br>
+        <input> name<br><br>
+        <label>  password</label><br>
+        <input> password<br><br>
+        <button>submit</button>
+    </form>
         </body>
 
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product API</title>
+  <style>
+    body { font-family: Arial; margin: 40px;  }
+    code { background:  white(203, 93%, 45%); padding-block: 40px; }
+  </style>
+</head>
+<body>
+
+<h1>📦 Product API</h1>
+<p>This API manages products using in-memory data.</p>
+
+<h2>Routes</h2>
+
+<ul>
+  <li><code>GET /api/products</code> – Get all products</li>
+  <li><code>GET /api/products/:id</code> – Get product by ID</li>
+  <li><code>POST /api/products</code> – Create product</li>
+  <li><code>PUT /api/products/:id</code> – Update product</li>
+  <li><code>DELETE /api/products/:id</code> – Delete product</li>
+</ul>
+
+<h2>Example Product</h2>
+<pre>
+{
+  "name": "Tablet",
+  "price": 500
+}
+</pre>
+
+</body>
 </html>
